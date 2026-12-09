@@ -1,0 +1,1355 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Soluções Automotivas Tochiba | Mecânica e Elétrica em Gravatal - SC</title>
+<meta name="description" content="Mais de 20 anos em Gravatal. Mecânica e elétrica automotiva com foco em diagnóstico técnico e revisões completas. Agende pelo WhatsApp.">
+<meta name="theme-color" content="#0D0D0D">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Soluções Automotivas Tochiba">
+<meta property="og:description" content="Mecânica e elétrica automotiva em Gravatal - SC. Mais de 20 anos de experiência, diagnóstico técnico e atendimento de confiança.">
+<meta property="og:image" content="assets/foto-oficina.webp">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Soluções Automotivas Tochiba",
+  "description": "Mecânica e elétrica automotiva com foco em diagnóstico técnico e revisões completas, em Gravatal - SC.",
+  "telephone": "+554836482782",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rod. SC-370, s/n, esquina com R. Antônio Domingos da Silva, Termas do Gravatal",
+    "addressLocality": "Gravatal",
+    "addressRegion": "SC",
+    "postalCode": "88735-000",
+    "addressCountry": "BR"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": -28.3235262, "longitude": -49.0813542 },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "12:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "13:30", "closes": "18:00" }
+  ],
+  "sameAs": ["https://www.instagram.com/solucoes_automotivas_tochiba"]
+}
+</script>
+<style>
+  :root{
+    --bg:#0D0D0D;
+    --bg-2:#121212;
+    --panel:#161616;
+    --panel-2:#1C1C1C;
+    --line:rgba(255,255,255,.08);
+    --line-strong:rgba(255,255,255,.16);
+    --txt:#FFFFFF;
+    --muted:#B8B8B8;
+    --muted-2:#9A9A9A;
+    --orange:#E87B25;
+    --orange-2:#F39A52;
+    --orange-rgb:232,123,37;
+    --orange-glow:rgba(232,123,37,.22);
+    --orange-glow-soft:rgba(232,123,37,.12);
+    --orange-line:rgba(232,123,37,.38);
+    --orange-line-soft:rgba(232,123,37,.18);
+    --red:#B23A1A;
+    --steel:#CFCFCF;
+    --green:#25D366;
+    --radius:16px;
+    --wrap:1180px;
+    --head-h:84px;
+    --font-body:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    --font-display:"Barlow Condensed","Arial Narrow",Impact,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--txt);font-family:var(--font-body);font-size:16px;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  body.locked{overflow:hidden}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  h1,h2,h3,h4{font-family:var(--font-display);font-weight:700;text-transform:uppercase;letter-spacing:.01em;line-height:.95;margin:0}
+  p{margin:0}
+  ::selection{background:var(--orange);color:#0D0D0D}
+  :focus-visible{outline:2px solid var(--orange-2);outline-offset:3px;border-radius:4px}
+  .wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 20px}
+  .skip{position:absolute;left:12px;top:-60px;z-index:200;background:var(--orange);color:#0D0D0D;font-weight:800;padding:10px 16px;border-radius:8px;transition:top .2s}
+  .skip:focus{top:12px}
+
+  /* header */
+  .site-head{position:fixed;inset:0 0 auto 0;z-index:90;height:var(--head-h);display:flex;align-items:center;transition:background .35s,border-color .35s,backdrop-filter .35s;border-bottom:1px solid transparent}
+  .site-head.scrolled{background:rgba(13,13,13,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom-color:var(--line)}
+  .head-inner{display:flex;align-items:center;gap:16px;width:100%;max-width:var(--wrap);margin:0 auto;padding:0 20px}
+  .brand{display:flex;align-items:center;gap:11px;min-width:0;flex:0 1 auto}
+  .brand-mark{width:auto;height:60px;flex:0 0 auto;display:grid;place-items:center;max-width:min(220px,calc(100vw - 96px))}
+  .brand-mark img{width:auto;height:100%;max-width:100%;object-fit:contain;display:block}
+  .brand-text{display:none}
+  .brand-text small{font-size:9px;letter-spacing:.22em;color:var(--muted);font-weight:700;text-transform:uppercase}
+  .brand-text strong{font-family:var(--font-display);font-size:22px;letter-spacing:.05em;text-transform:uppercase;font-weight:700}
+  .site-nav{display:none;align-items:center;gap:4px;margin-left:auto}
+  .site-nav a{position:relative;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:10px 12px;border-radius:8px;transition:color .2s}
+  .site-nav a::after{content:"";position:absolute;left:12px;right:12px;bottom:5px;height:2px;background:var(--orange);transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+  .site-nav a:hover,.site-nav a.active{color:var(--txt)}
+  .site-nav a:hover::after,.site-nav a.active::after{transform:scaleX(1)}
+  .head-actions{display:flex;align-items:center;gap:10px;margin-left:auto}
+  .site-nav + .head-actions{margin-left:0}
+  .head-call{display:none;width:42px;height:42px;border-radius:10px;place-items:center;border:1px solid var(--line);color:var(--steel);transition:border-color .2s,color .2s}
+  .head-call:hover{border-color:var(--orange);color:var(--orange-2)}
+  .head-cta{display:none !important}
+  .head-wa{display:none !important}
+  .menu-btn{width:44px;height:44px;border:1px solid var(--line);border-radius:10px;display:grid;place-items:center;gap:5px;align-content:center;transition:border-color .2s;margin-left:auto}
+  .menu-btn span{display:block;width:19px;height:2px;background:var(--txt);border-radius:2px;transition:transform .28s,opacity .2s}
+  .menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  .mobile-menu{position:fixed;top:var(--head-h);left:0;right:0;z-index:89;background:rgba(13,13,13,.98);backdrop-filter:blur(16px);border-bottom:1px solid var(--line);padding:10px 20px 22px;display:grid;gap:2px;transform:translateY(-12px);opacity:0;visibility:hidden;pointer-events:none;transition:transform .3s,opacity .25s,visibility .3s;max-height:calc(100svh - var(--head-h));overflow:auto}
+  .mobile-menu.open{transform:none;opacity:1;visibility:visible;pointer-events:auto}
+  .mobile-menu a.m-link{display:flex;align-items:center;justify-content:space-between;padding:14px 4px;border-bottom:1px solid var(--line);font-family:var(--font-display);font-size:26px;text-transform:uppercase;letter-spacing:.04em;color:var(--txt)}
+  .mobile-menu a.m-link span{font-family:var(--font-body);font-size:11px;letter-spacing:.15em;color:var(--muted-2)}
+  .mobile-menu .m-foot{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+
+  /* buttons */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:800;font-size:13px;letter-spacing:.07em;text-transform:uppercase;padding:15px 20px;border-radius:11px;border:1px solid transparent;transition:transform .2s ease,box-shadow .25s,background .2s,border-color .2s,color .2s;line-height:1.15;text-align:center;white-space:nowrap}
+  .btn svg{flex:0 0 auto}
+  .btn:active{transform:translateY(1px) scale(.995)}
+  .btn-primary{background:linear-gradient(145deg,var(--orange-2),var(--orange) 60%,#C96512);color:#0D0D0D;box-shadow:0 12px 30px -12px rgba(var(--orange-rgb),.55),inset 0 1px 0 rgba(255,255,255,.28)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 36px -12px rgba(var(--orange-rgb),.65),inset 0 1px 0 rgba(255,255,255,.3)}
+  .btn-outline{border-color:var(--line-strong);color:var(--txt);background:rgba(255,255,255,.03)}
+  .btn-outline:hover{border-color:var(--orange);color:var(--orange-2);background:var(--orange-glow-soft)}
+  .btn-ghost{color:var(--steel);border-color:transparent;padding-left:6px;padding-right:6px}
+  .btn-ghost:hover{color:var(--txt)}
+  .btn-block{width:100%}
+  .btn-lg{padding:17px 26px;font-size:14px}
+
+  /* hero */
+  .hero{position:relative;padding:calc(var(--head-h) + 34px) 0 40px;isolation:isolate;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(58% 50% at 82% 6%,rgba(var(--orange-rgb),.22),transparent 66%),radial-gradient(45% 45% at 0% 38%,rgba(var(--orange-rgb),.10),transparent 70%),radial-gradient(60% 45% at 45% 0%,rgba(255,255,255,.04),transparent 70%),linear-gradient(180deg,#141414 0%,var(--bg) 78%)}
+  .hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(70% 60% at 50% 20%,#000 20%,transparent 100%);-webkit-mask-image:radial-gradient(70% 60% at 50% 20%,#000 20%,transparent 100%)}
+  .hero-inner{display:grid;gap:38px}
+  .eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:11px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--steel);margin-bottom:20px}
+  .eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 4px var(--orange-glow-soft)}
+  .hero h1{display:flex;flex-direction:column;gap:2px}
+  .h1-top{font-size:clamp(1.45rem,5.4vw,2.65rem);letter-spacing:.17em;font-weight:600;color:var(--steel)}
+  .h1-brand{position:relative;font-size:clamp(3.9rem,17vw,8.4rem);line-height:.86;letter-spacing:.005em;background:linear-gradient(180deg,#FFFDF8 10%,#D9DEDC 60%,#93A3A6);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 18px 40px rgba(0,0,0,.45))}
+  .h1-brand::after{content:"";display:inline-block;width:.16em;height:.16em;border-radius:2px;background:var(--orange);margin-left:.07em;vertical-align:baseline;transform:translateY(-.02em);box-shadow:0 0 26px rgba(247,90,11,.7)}
+  .hero .lead{margin-top:22px;color:var(--muted);max-width:52ch;font-size:clamp(.98rem,2.4vw,1.06rem)}
+  .hero .lead strong{color:var(--txt);font-weight:600}
+  .hero-badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .pill{display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.035);font-size:12px;font-weight:700;color:var(--txt)}
+  .pill svg{color:var(--orange-2)}
+  .pill.hot{border-color:rgba(247,90,11,.4);background:rgba(247,90,11,.11);color:#FFC7A3}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  .cta-row .btn{flex:1 1 auto}
+  .hero-meta{display:flex;align-items:center;gap:10px;margin-top:24px;font-size:12.5px;color:var(--muted-2);flex-wrap:wrap}
+  .status{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.03);font-size:11.5px;font-weight:700;letter-spacing:.04em;color:var(--muted);text-transform:uppercase}
+  .status i{width:7px;height:7px;border-radius:50%;background:#7F8A90;flex:0 0 7px}
+  .status.open{color:#B8F5CE;border-color:rgba(37,211,102,.3);background:rgba(37,211,102,.08)}
+  .status.open i{background:var(--green);box-shadow:0 0 0 4px rgba(37,211,102,.14)}
+  .status.closed{color:#FFB9AE;border-color:var(--orange-line);background:rgba(247,90,11,.07)}
+  .status.closed i{background:var(--orange)}
+  .hero-media{position:relative}
+  .hero-frame{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line-strong);aspect-ratio:4/4.4;background:var(--panel);box-shadow:0 40px 80px -30px rgba(0,0,0,.8);margin:0}
+  .hero-frame img{width:100%;height:100%;object-fit:cover;transform:scale(1.02)}
+  .hero-frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,13,13,.05) 30%,rgba(13,13,13,.72) 100%);pointer-events:none}
+  .hero-frame .badge-years{position:absolute;top:14px;right:14px;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;width:78px;height:78px;border-radius:50%;background:var(--orange);color:#0D0D0D;font-family:var(--font-display);line-height:.85;box-shadow:0 10px 24px -8px rgba(var(--orange-rgb),.55);transform:rotate(6deg)}
+  .hero-frame .badge-years b{font-size:30px;letter-spacing:-.01em}
+  .hero-frame .badge-years small{font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-top:3px}
+  .hero-frame .media-caption{position:absolute;left:14px;right:14px;bottom:14px;z-index:2;display:flex;align-items:center;gap:12px;padding:13px 14px;border-radius:12px;background:rgba(20,20,20,.72);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+  .media-caption .ic{width:38px;height:38px;flex:0 0 38px;border-radius:9px;display:grid;place-items:center;background:rgba(247,90,11,.14);color:var(--orange-2);border:1px solid rgba(247,90,11,.3)}
+  .media-caption small{display:block;font-size:10px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--orange-2)}
+  .media-caption strong{display:block;font-size:13px;font-weight:700;color:var(--txt);letter-spacing:.01em}
+  .hero-frame .rating-chip{position:absolute;top:14px;left:14px;z-index:2;display:none}
+  .tag-rating{display:inline-flex;align-items:center;gap:7px;padding:8px 11px;border-radius:9px;background:rgba(20,20,20,.78);border:1px solid rgba(255,255,255,.14);font-size:11.5px;font-weight:800;color:#F3D7B8;backdrop-filter:blur(8px)}
+  .trust{border-block:1px solid var(--line);background:rgba(255,255,255,.018)}
+  .trust-inner{display:flex;flex-wrap:wrap;width:100%}
+  .trust-item{flex:1 1 50%;display:flex;align-items:center;gap:11px;padding:16px 18px;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .trust-item svg{color:var(--orange-2);flex:0 0 auto}
+  .trust-item strong{color:var(--txt);font-weight:800}
+
+  /* sections */
+  .section{padding:74px 0;position:relative}
+  .section-head{max-width:640px;margin-bottom:38px}
+  .kicker{display:inline-flex;align-items:center;gap:9px;font-size:11px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--orange-2);margin-bottom:14px}
+  .kicker::before{content:"";width:26px;height:2px;background:var(--orange);border-radius:2px}
+  .section-head h2{font-size:clamp(2.1rem,6.4vw,3.6rem);letter-spacing:.01em}
+  .section-head p{color:var(--muted);margin-top:14px;max-width:56ch}
+  .h2-accent{color:var(--orange)}
+
+  /* services */
+  .services-grid{display:grid;gap:14px}
+  .service{position:relative;padding:22px 20px;border-radius:var(--radius);background:linear-gradient(160deg,rgba(255,255,255,.045),rgba(255,255,255,.012));border:1px solid var(--line);overflow:hidden;transition:transform .3s,border-color .3s,background .3s}
+  .service::after{content:"";position:absolute;left:20px;right:20px;top:0;height:2px;background:linear-gradient(90deg,var(--orange),transparent 80%);opacity:0;transition:opacity .3s}
+  .service:hover{transform:translateY(-4px);border-color:var(--orange-line);background:linear-gradient(160deg,rgba(247,90,11,.075),rgba(255,255,255,.015))}
+  .service:hover::after{opacity:1}
+  .service .num{position:absolute;top:16px;right:18px;font-family:var(--font-display);font-size:15px;font-weight:600;letter-spacing:.08em;color:var(--muted-2)}
+  .service .icon{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;margin-bottom:18px;background:var(--orange-glow-soft);border:1px solid rgba(247,90,11,.26);color:var(--orange-2);transition:transform .3s,background .3s}
+  .service:hover .icon{transform:translateY(-2px) rotate(-3deg);background:var(--orange-glow-soft)}
+  .service h3{font-size:22px;line-height:1.05;letter-spacing:.02em;padding-right:28px}
+  .service p{color:var(--muted);font-size:14.5px;margin-top:10px}
+  .service .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+  .chips span{font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--steel);border:1px solid var(--line);border-radius:999px;padding:4px 9px}
+  .service-cta{margin-top:26px;display:flex;flex-wrap:wrap;align-items:center;gap:14px;justify-content:space-between;padding:20px;border-radius:var(--radius);border:1px solid var(--line);background:rgba(255,255,255,.025)}
+  .service-cta p{font-weight:700;font-size:15px;max-width:32ch}
+  .service-cta p span{display:block;color:var(--muted);font-weight:500;font-size:13px;margin-top:2px}
+
+  /* gallery */
+  .gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:30px}
+  .g-item{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--panel);cursor:zoom-in;aspect-ratio:9/11;padding:0;text-align:left}
+  .g-item:first-child{grid-column:1/-1;aspect-ratio:16/10}
+  .g-item img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1),filter .4s}
+  .g-item::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(13,13,13,.45));opacity:.7;transition:opacity .3s}
+  .g-item:hover img{transform:scale(1.05);filter:brightness(1.06)}
+  .g-item:hover::after{opacity:1}
+  .g-zoom{position:absolute;right:10px;bottom:10px;z-index:2;width:34px;height:34px;border-radius:9px;display:grid;place-items:center;background:rgba(13,13,13,.62);border:1px solid var(--line-strong);color:#fff;opacity:0;transform:translateY(4px);transition:opacity .25s,transform .25s;pointer-events:none}
+  .g-item:hover .g-zoom,.g-item:focus-visible .g-zoom{opacity:1;transform:none}
+  .space-features{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+  .space-item{padding:16px 14px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.02)}
+  .space-item .icon-sm{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;background:rgba(255,255,255,.04);color:var(--steel);margin-bottom:10px}
+  .space-item h4{font-size:15px;letter-spacing:.04em;line-height:1.2;text-transform:uppercase}
+  .space-item p{font-size:12.5px;color:var(--muted);margin-top:5px;line-height:1.5}
+
+  /* why */
+  .why{background:linear-gradient(180deg,transparent,rgba(255,255,255,.022) 30%,transparent)}
+  .why-grid{display:grid;gap:30px}
+  .why-card{position:relative;border-radius:18px;border:1px solid var(--line);overflow:hidden;padding:28px 24px;background:radial-gradient(120% 100% at 100% 0%,var(--orange-glow-soft),transparent 60%),linear-gradient(160deg,var(--panel-2),var(--bg-2))}
+  .why-card .big{font-family:var(--font-display);font-size:clamp(4.6rem,16vw,7rem);line-height:.82;color:var(--orange);letter-spacing:-.01em;display:flex;align-items:flex-start}
+  .why-card .big sup{font-size:.32em;margin-top:.2em;color:var(--orange-2)}
+  .why-card h3{font-size:clamp(1.7rem,5vw,2.2rem);margin-top:12px;letter-spacing:.02em}
+  .why-card p{color:var(--muted);font-size:14px;margin-top:10px;max-width:34ch}
+  .why-card .line{height:2px;width:54px;background:var(--orange);margin-top:20px}
+  .why-list{display:grid;gap:0}
+  .why-item{display:flex;gap:16px;padding:18px 2px;border-bottom:1px solid var(--line);align-items:flex-start}
+  .why-item:last-child{border-bottom:0}
+  .why-item .check{width:30px;height:30px;flex:0 0 30px;border-radius:8px;display:grid;place-items:center;background:var(--orange-glow-soft);border:1px solid var(--orange-line-soft);color:var(--orange-2);margin-top:2px}
+  .why-item p{font-size:15.5px;font-weight:600;line-height:1.4}
+  .why-item .idx{margin-left:auto;font-family:var(--font-display);color:var(--muted-2);font-size:14px;letter-spacing:.08em;padding-top:4px}
+
+  /* reviews */
+  .reviews-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:34px}
+  .rating-box{display:flex;align-items:center;gap:14px;padding:13px 16px;border-radius:13px;border:1px solid rgba(247,90,11,.3);background:rgba(247,90,11,.07)}
+  .rating-box .score{font-family:var(--font-display);font-size:34px;line-height:1;color:var(--txt)}
+  .rating-box .score span{font-size:15px;color:var(--muted)}
+  .rating-box small{display:block;font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:2px}
+  .stars{display:inline-flex;gap:2px;color:var(--orange-2);margin-top:3px}
+  .reviews-grid{display:grid;gap:12px}
+  .review{position:relative;padding:24px 20px 20px;border-radius:14px;border:1px solid var(--line);background:linear-gradient(165deg,rgba(255,255,255,.045),rgba(255,255,255,.012))}
+  .review .quote-mark{font-family:var(--font-display);font-size:54px;line-height:.6;color:rgba(247,90,11,.4);height:20px}
+  .review blockquote{margin:10px 0 20px;font-size:15px;line-height:1.55;color:#D9D6CF}
+  .review .who{display:flex;align-items:center;gap:11px;border-top:1px solid var(--line);padding-top:14px}
+  .who .av{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;flex:0 0 36px;background:linear-gradient(145deg,#233039,#141C21);border:1px solid var(--line-strong);font-family:var(--font-display);font-size:16px;color:var(--steel);letter-spacing:.03em}
+  .who strong{display:block;font-size:13px;font-weight:700;letter-spacing:.01em}
+  .who small{display:block;font-size:11px;color:var(--muted-2);margin-top:1px}
+  .reviews-note{margin-top:18px;font-size:12px;color:var(--muted-2);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+  .reviews-note a{color:var(--steel);border-bottom:1px solid rgba(255,255,255,.25);padding-bottom:1px}
+  .reviews-note a:hover{color:var(--orange-2);border-color:var(--orange-2)}
+
+  /* contact */
+  .contact{background:linear-gradient(180deg,transparent,#0A1014 30%,#070A0C)}
+  .contact-grid{display:grid;gap:16px}
+  .info-card{padding:20px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.025);display:flex;gap:14px;align-items:flex-start}
+  .info-card .icon{width:42px;height:42px;flex:0 0 42px;border-radius:10px;display:grid;place-items:center;background:var(--orange-glow-soft);border:1px solid rgba(var(--orange-rgb),.24);color:var(--orange-2)}
+  .info-card h4{font-size:12px;letter-spacing:.16em;color:var(--muted-2);font-weight:700;text-transform:uppercase}
+  .info-card p,.info-card a{font-size:14px;color:var(--txt);margin-top:4px;line-height:1.5;display:block}
+  .info-card a:hover{color:var(--orange-2)}
+  .info-card .sub{font-size:12px;color:var(--muted);margin-top:6px}
+  .socials{display:flex;gap:8px;margin-top:10px}
+  .social-link{display:inline-flex;align-items:center;gap:8px;padding:8px 11px;border-radius:8px;border:1px solid var(--line);font-size:12px;font-weight:700;color:var(--muted);transition:border-color .2s,color .2s,background .2s}
+  .social-link:hover{border-color:var(--orange);color:var(--orange-2);background:var(--orange-glow-soft)}
+  .book-panel{position:relative;border-radius:18px;overflow:hidden;padding:28px 22px;border:1px solid rgba(247,90,11,.32);background:radial-gradient(120% 90% at 100% 0%,rgba(var(--orange-rgb),.22),transparent 55%),linear-gradient(160deg,#151D22,#0B1013);display:flex;flex-direction:column;gap:8px}
+  .book-panel .when{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--orange-2);margin-bottom:6px}
+  .book-panel h3{font-size:clamp(1.9rem,6vw,2.6rem);letter-spacing:.01em;line-height:1}
+  .book-panel p{color:var(--muted);font-size:14px;margin:10px 0 20px;max-width:40ch}
+  .book-panel .note{display:flex;gap:8px;align-items:flex-start;font-size:11.5px;color:var(--muted-2);margin-top:14px;line-height:1.45}
+  .book-panel .note svg{flex:0 0 auto;margin-top:2px;color:var(--steel)}
+  .book-panel .ghost-links{display:flex;flex-wrap:wrap;gap:14px;margin-top:18px;font-size:12px;font-weight:700;color:var(--steel)}
+  .book-panel .ghost-links a{display:inline-flex;align-items:center;gap:6px;border-bottom:1px solid rgba(255,255,255,.2);padding-bottom:2px}
+  .book-panel .ghost-links a:hover{color:var(--orange-2);border-color:var(--orange-2)}
+  .map-wrap{position:relative;margin-top:16px;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--panel)}
+  .map-wrap iframe{display:block;width:100%;height:340px;border:0;filter:grayscale(.25) contrast(1.02) brightness(.92)}
+  .map-btn{position:absolute;left:14px;bottom:14px;z-index:2;box-shadow:0 10px 26px rgba(0,0,0,.5)}
+
+  /* footer */
+  .site-foot{border-top:1px solid var(--line);padding:46px 0 96px;background:#070A0C}
+  .foot-grid{display:grid;gap:30px;grid-template-columns:1fr}
+  .foot-brand .brand{margin-bottom:14px}
+  .foot-brand p{color:var(--muted);font-size:13px;max-width:32ch}
+  .foot-col h4{font-size:11px;letter-spacing:.18em;color:var(--muted-2);margin-bottom:14px;font-family:var(--font-body);font-weight:800;text-transform:uppercase}
+  .foot-col p,.foot-col a{display:block;font-size:13px;color:var(--muted);margin-bottom:8px;line-height:1.5}
+  .foot-col a:hover{color:var(--orange-2)}
+  .foot-social{display:flex;gap:8px;margin-top:12px}
+  .foot-social a{width:36px;height:36px;border-radius:9px;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted)}
+  .foot-social a:hover{border-color:var(--orange);color:var(--orange-2)}
+  .foot-bottom{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between;align-items:center;border-top:1px solid var(--line);margin-top:34px;padding-top:18px;font-size:11.5px;color:var(--muted-2)}
+  .foot-bottom strong{color:var(--muted);font-weight:700}
+
+  /* floating whatsapp */
+  .float-wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:80;display:inline-flex;align-items:center;gap:10px;height:56px;padding:0 16px;border-radius:999px;background:linear-gradient(145deg,#2EE06F,#1FA855);color:#062012;font-weight:800;font-size:12.5px;letter-spacing:.04em;box-shadow:0 14px 34px -8px rgba(0,0,0,.65),inset 0 0 0 1px rgba(255,255,255,.14);transition:transform .25s,box-shadow .25s}
+  .float-wa:hover{transform:translateY(-3px)}
+  .float-wa .label{display:none}
+  .float-wa::before{content:"";position:absolute;inset:-6px;border-radius:inherit;border:1px solid rgba(37,211,102,.4);animation:pulse 2.6s ease-out infinite;pointer-events:none}
+  @keyframes pulse{0%{transform:scale(.94);opacity:.8}70%{transform:scale(1.1);opacity:0}100%{opacity:0}}
+
+  /* modal */
+  .modal{position:fixed;inset:0;z-index:120;display:flex;align-items:flex-end;justify-content:center;padding:0;visibility:hidden;pointer-events:none}
+  .modal.open{visibility:visible;pointer-events:auto}
+  .modal-backdrop{position:absolute;inset:0;background:rgba(3,5,6,.7);backdrop-filter:blur(6px);opacity:0;transition:opacity .3s}
+  .modal.open .modal-backdrop{opacity:1}
+  .sheet{position:relative;width:100%;max-width:560px;max-height:92svh;overflow:auto;background:linear-gradient(170deg,#131B20,#0A0E11 70%);border:1px solid var(--line-strong);border-bottom:0;border-radius:20px 20px 0 0;padding:22px 20px calc(22px + env(safe-area-inset-bottom));transform:translateY(28px);opacity:0;transition:transform .35s cubic-bezier(.2,.8,.2,1),opacity .3s;box-shadow:0 -30px 80px rgba(0,0,0,.6)}
+  .modal.open .sheet{transform:none;opacity:1}
+  .sheet-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+  .sheet-head .kicker{margin-bottom:8px}
+  .sheet-head h3{font-size:clamp(1.8rem,7vw,2.4rem);line-height:.95}
+  .sheet-head p{font-size:12.5px;color:var(--muted);margin-top:8px;max-width:38ch}
+  .close-btn{width:38px;height:38px;flex:0 0 38px;border-radius:10px;border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);transition:border-color .2s,color .2s}
+  .close-btn:hover{border-color:var(--orange);color:var(--orange-2)}
+  form{margin-top:18px}
+  .form-grid{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .field{display:flex;flex-direction:column;gap:6px;grid-column:1/-1;min-width:0}
+  .field.half{grid-column:auto}
+  .field label{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .field label .req{color:var(--orange-2)}
+  .field input,.field select,.field textarea{width:100%;min-width:0;background:#0A0F12;border:1px solid var(--line-strong);color:var(--txt);border-radius:10px;padding:12px;font-size:16px;font-family:inherit;line-height:1.3;transition:border-color .2s,box-shadow .2s;appearance:none;-webkit-appearance:none}
+  .field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23B8B8B8' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:34px}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--orange);box-shadow:0 0 0 3px var(--orange-glow-soft)}
+  .field input::placeholder,.field textarea::placeholder{color:#5F6D74}
+  .field input[aria-invalid="true"],.field select[aria-invalid="true"]{border-color:#FF6B57;box-shadow:0 0 0 3px rgba(255,107,87,.12)}
+  .field .hint{font-size:10.5px;color:var(--muted-2);line-height:1.4}
+  .field .err{font-size:11px;color:#FF8A77;font-weight:600;line-height:1.35;display:none}
+  .field.invalid .err{display:block}
+  input[type="date"]{color-scheme:dark}
+  .form-alert{display:none;gap:9px;align-items:flex-start;margin-top:12px;padding:11px 12px;border-radius:9px;background:rgba(255,107,87,.1);border:1px solid rgba(255,107,87,.3);font-size:12px;color:#FFB3A6}
+  .form-alert.show{display:flex}
+  .form-alert svg{flex:0 0 auto;margin-top:1px}
+  .submit-row{margin-top:16px;display:flex;flex-direction:column;gap:9px}
+  .submit-row .btn{width:100%}
+  .submit-note{font-size:10.5px;color:var(--muted-2);text-align:center;line-height:1.45}
+
+  /* lightbox */
+  .lightbox{position:fixed;inset:0;z-index:140;background:rgba(4,6,7,.94);display:none;align-items:center;justify-content:center;padding:18px}
+  .lightbox.open{display:flex}
+  .lightbox img{max-width:100%;max-height:88svh;border-radius:10px;border:1px solid var(--line-strong);object-fit:contain}
+  .lb-close,.lb-prev,.lb-next{position:absolute;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(20,28,33,.9);border:1px solid var(--line-strong);color:#fff}
+  .lightbox img{cursor:zoom-out}
+  .lb-close{top:16px;right:16px}
+  .lb-prev{left:12px;top:50%;transform:translateY(-50%)}
+  .lb-next{right:12px;top:50%;transform:translateY(-50%)}
+  .lb-close:hover,.lb-prev:hover,.lb-next:hover{border-color:var(--orange);color:var(--orange-2)}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .reveal[data-d="1"]{transition-delay:.08s}
+  .reveal[data-d="2"]{transition-delay:.16s}
+  .reveal[data-d="3"]{transition-delay:.24s}
+  .reveal[data-d="4"]{transition-delay:.32s}
+
+  @media (min-width:560px){
+    .cta-row .btn{flex:0 1 auto}
+    .trust-item{flex:1 1 25%;border-bottom:0}
+    .services-grid{grid-template-columns:1fr 1fr}
+    .reviews-grid{grid-template-columns:1fr 1fr}
+    .float-wa .label{display:inline}
+    .sheet{border-radius:20px;border-bottom:1px solid var(--line-strong);margin-bottom:24px;max-height:88svh}
+    .modal{align-items:center;padding:24px}
+    .form-grid{gap:14px}
+  }
+  @media (min-width:760px){
+    .section{padding:94px 0}
+    .foot-grid{grid-template-columns:1.4fr 1fr 1fr}
+    .contact-grid{grid-template-columns:1.15fr .85fr;align-items:start}
+    .hero{padding:calc(var(--head-h) + 56px) 0 64px}
+    .hero-inner{grid-template-columns:1.08fr .92fr;align-items:center;gap:46px}
+    .hero-frame{aspect-ratio:4/4.7}
+    .gallery{grid-template-columns:1.35fr 1fr 1fr;align-items:stretch}
+    .g-item,.g-item:first-child{grid-column:auto;aspect-ratio:9/13}
+    .space-features{grid-template-columns:repeat(4,1fr)}
+    .services-grid{grid-template-columns:repeat(3,1fr)}
+    .why-grid{grid-template-columns:.8fr 1.2fr;gap:44px;align-items:start}
+    .why-card{position:sticky;top:calc(var(--head-h) + 24px)}
+    .reviews-grid{grid-template-columns:repeat(3,1fr)}
+    .why-item p{font-size:16.5px}
+  }
+  @media (min-width:960px){
+    :root{--head-h:88px}
+    .site-nav{display:flex}
+    .head-cta{display:inline-flex !important}
+    .head-call{display:grid}
+    .head-wa{display:none !important}
+    .menu-btn{display:none}
+    .brand-text{display:flex;flex-direction:column;line-height:1.05}
+    .brand-mark{height:56px;max-width:240px}
+    .site-foot{padding-bottom:34px}
+    .mobile-menu{display:none !important}
+    .hero-frame{aspect-ratio:4/4.5}
+    .hero-frame .rating-chip{display:block}
+    .services-grid{grid-template-columns:repeat(6,1fr)}
+    .service{grid-column:span 2}
+    .service.wide{grid-column:span 3}
+    .gallery{grid-template-columns:1.5fr 1fr 1fr;gap:12px}
+    .foot-grid{grid-template-columns:1.5fr 1fr 1fr 1fr}
+    .hero .lead{font-size:1.08rem}
+    .map-wrap iframe{height:400px}
+  }
+  @media (max-width:959px){
+    .brand-text{display:none !important}
+    .head-cta{display:none !important}
+    .head-wa{display:none !important}
+    .site-head .head-inner{gap:12px}
+    .brand-mark{height:60px;max-width:min(220px,calc(100vw - 96px))}
+  }
+  @media (max-width:420px){
+    .field.half{grid-column:1/-1}
+    .cta-row .btn{width:100%}
+    .head-inner{padding:0 16px}
+    .brand-mark{max-width:min(210px,calc(100vw - 92px))}
+  }
+  @media (max-width:380px){
+    .head-inner{padding:0 14px;gap:10px}
+    .brand-mark{height:56px;max-width:min(196px,calc(100vw - 84px))}
+    .menu-btn{width:42px;height:42px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+    .reveal{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body id="inicio">
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+
+<header class="site-head" id="topo">
+  <div class="head-inner">
+    <a class="brand" href="#inicio" aria-label="Soluções Automotivas Tochiba — início">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/logo-tochiba.png" alt="" width="320" height="249"></span>
+      <span class="brand-text">
+        <small>Soluções Automotivas</small>
+        <strong>Tochiba</strong>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="Navegação principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#estrutura">Estrutura</a>
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="head-actions">
+      <a class="head-call" href="tel:+554836482782" aria-label="Ligar para (48) 3648-2782" title="Telefone fixo">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      </a>
+      <button class="btn btn-primary head-cta" data-open-booking type="button">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.4 15.16L2 22l4.98-1.6A9.9 9.9 0 1 0 12.04 2Zm5.78 14.06c-.24.68-1.4 1.3-1.94 1.35-.52.06-1.17.08-1.88-.12a16.7 16.7 0 0 1-1.7-.63c-3-1.3-4.95-4.33-5.1-4.53-.15-.2-1.22-1.62-1.22-3.1 0-1.46.78-2.19 1.05-2.49.28-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.24.6.83 2.04.9 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.14.17-.3.39-.43.52-.15.15-.3.31-.13.6.17.3.75 1.25 1.62 2.03 1.11 1 2.05 1.3 2.34 1.45.3.15.47.13.64-.08.17-.2.73-.86.93-1.15.2-.3.4-.25.67-.15.27.1 1.7.8 1.99.95.3.15.5.22.57.35.07.12.07.73-.17 1.4Z"/></svg>
+        Agendar
+      </button>
+      <button class="head-wa" data-open-booking type="button" aria-label="Agendar pelo WhatsApp">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.4 15.16L2 22l4.98-1.6A9.9 9.9 0 1 0 12.04 2Zm5.78 14.06c-.24.68-1.4 1.3-1.94 1.35-.52.06-1.17.08-1.88-.12a16.7 16.7 0 0 1-1.7-.63c-3-1.3-4.95-4.33-5.1-4.53-.15-.2-1.22-1.62-1.22-3.1 0-1.46.78-2.19 1.05-2.49.28-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.24.6.83 2.04.9 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.14.17-.3.39-.43.52-.15.15-.3.31-.13.6.17.3.75 1.25 1.62 2.03 1.11 1 2.05 1.3 2.34 1.45.3.15.47.13.64-.08.17-.2.73-.86.93-1.15.2-.3.4-.25.67-.15.27.1 1.7.8 1.99.95.3.15.5.22.57.35.07.12.07.73-.17 1.4Z"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a class="m-link" href="#servicos">Serviços <span>01</span></a>
+  <a class="m-link" href="#estrutura">Estrutura <span>02</span></a>
+  <a class="m-link" href="#diferenciais">Diferenciais <span>03</span></a>
+  <a class="m-link" href="#depoimentos">Depoimentos <span>04</span></a>
+  <a class="m-link" href="#contato">Contato <span>05</span></a>
+  <div class="m-foot">
+    <button class="btn btn-primary" data-open-booking type="button">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.4 15.16L2 22l4.98-1.6A9.9 9.9 0 1 0 12.04 2Zm5.78 14.06c-.24.68-1.4 1.3-1.94 1.35-.52.06-1.17.08-1.88-.12a16.7 16.7 0 0 1-1.7-.63c-3-1.3-4.95-4.33-5.1-4.53-.15-.2-1.22-1.62-1.22-3.1 0-1.46.78-2.19 1.05-2.49.28-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.24.6.83 2.04.9 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.14.17-.3.39-.43.52-.15.15-.3.31-.13.6.17.3.75 1.25 1.62 2.03 1.11 1 2.05 1.3 2.34 1.45.3.15.47.13.64-.08.17-.2.73-.86.93-1.15.2-.3.4-.25.67-.15.27.1 1.7.8 1.99.95.3.15.5.22.57.35.07.12.07.73-.17 1.4Z"/></svg>
+      Agendar pelo WhatsApp
+    </button>
+    <a class="btn btn-outline" href="tel:+554836482782">(48) 3648-2782</a>
+  </div>
+</div>
+
+<main id="conteudo">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="dot"></span> Gravatal · Santa Catarina</div>
+        <h1 id="hero-title">
+          <span class="h1-top">Soluções Automotivas</span>
+          <span class="h1-brand">Tochiba</span>
+        </h1>
+        <p class="lead"><strong>Mecânica e elétrica automotiva</strong> com foco em diagnóstico técnico e revisões completas. Cuidamos do seu veículo com profissionalismo e dedicação.</p>
+        <div class="hero-badges">
+          <span class="pill hot">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.2l5.9-.9z"/></svg>
+            Mais de 20 anos em Gravatal
+          </span>
+          <span class="pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg>
+            Mecânica &amp; elétrica
+          </span>
+        </div>
+        <div class="cta-row">
+          <button class="btn btn-primary btn-lg" data-open-booking type="button">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.4 15.16L2 22l4.98-1.6A9.9 9.9 0 1 0 12.04 2Zm5.78 14.06c-.24.68-1.4 1.3-1.94 1.35-.52.06-1.17.08-1.88-.12a16.7 16.7 0 0 1-1.7-.63c-3-1.3-4.95-4.33-5.1-4.53-.15-.2-1.22-1.62-1.22-3.1 0-1.46.78-2.19 1.05-2.49.28-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.24.6.83 2.04.9 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.14.17-.3.39-.43.52-.15.15-.3.31-.13.6.17.3.75 1.25 1.62 2.03 1.11 1 2.05 1.3 2.34 1.45.3.15.47.13.64-.08.17-.2.73-.86.93-1.15.2-.3.4-.25.67-.15.27.1 1.7.8 1.99.95.3.15.5.22.57.35.07.12.07.73-.17 1.4Z"/></svg>
+            Agendar pelo WhatsApp
+          </button>
+          <a class="btn btn-outline btn-lg" href="https://www.google.com/maps/place/solu%C3%A7%C3%B5es+Automotivas+Tochiba/@-28.3235262,-49.0813542,17z" target="_blank" rel="noopener">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            Localização
+          </a>
+          <a class="btn btn-ghost" href="tel:+554836482782">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Telefone fixo
+          </a>
+        </div>
+        <div class="hero-meta">
+          <span class="status" id="openStatus"><i></i><span>Aberto agora</span></span>
+          <span>Seg a sex · 08h–12h / 13h30–18h</span>
+        </div>
+      </div>
+
+      <div class="hero-media reveal" data-d="1">
+        <figure class="hero-frame">
+          <img src="assets/foto-oficina.webp" alt="Estrutura da oficina Soluções Automotivas Tochiba, em Gravatal" width="720" height="1280" fetchpriority="high">
+          <span class="badge-years"><b>20+</b><small>anos</small></span>
+          <span class="rating-chip tag-rating">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5 1-4.7 4.6 1.1 6.4-5.8-3-5.8 3 1.1-6.4L2.6 9.5l6.5-1z"/></svg>
+            4,5/5 no Facebook
+          </span>
+          <figcaption class="media-caption">
+            <span class="ic">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.2 2.2-3-3 2.2-2.2Z"/></svg>
+            </span>
+            <span>
+              <small>Diagnóstico técnico</small>
+              <strong>Scanner e osciloscópio</strong>
+            </span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust">
+    <div class="wrap">
+      <div class="trust-inner">
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6z"/><path d="m9 12 2 2 4-4"/></svg>
+          <span><strong>20+ anos</strong> de experiência</span>
+        </div>
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h4M7 13h2M15 9h2v4h-2zM15 16h2"/></svg>
+          <span>Diagnóstico <strong>eletrônico</strong></span>
+        </div>
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg>
+          <span>Câmbio <strong>automático</strong></span>
+        </div>
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 17h4V5H2v12h3M10 17a2 2 0 1 1-4 0M20 17h2v-3.3L19.5 9H14v8h2M20 17a2 2 0 1 1-4 0"/></svg>
+          <span>Frotas <strong>e diesel</strong></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="section" id="servicos" aria-labelledby="servicos-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="kicker">Especialidades e serviços</div>
+        <h2 id="servicos-title">O que sua <span class="h2-accent">oficina</span> resolve</h2>
+        <p>Da revisão de rotina ao diagnóstico eletrônico: atendimento técnico para carros de passeio, utilitários e veículos a diesel.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service wide reveal">
+          <span class="num">01</span>
+          <span class="icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.2 2.2-3-3 2.2-2.2Z"/></svg>
+          </span>
+          <h3>Revisões preventivas e corretivas</h3>
+          <p>Manutenção geral, troca de óleo e filtros, freios e suspensão.</p>
+          <div class="chips"><span>Manutenção geral</span><span>Óleo e filtros</span><span>Freios</span><span>Suspensão</span></div>
+        </article>
+
+        <article class="service wide reveal" data-d="1">
+          <span class="num">02</span>
+          <span class="icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>
+          </span>
+          <h3>Elétrica e diagnóstico eletrônico</h3>
+          <p>Falhas no motor e em injeção eletrônica e direta, com scanner e osciloscópio.</p>
+          <div class="chips"><span>Scanner</span><span>Osciloscópio</span><span>Injeção eletrônica</span><span>Injeção direta</span></div>
+        </article>
+
+        <article class="service reveal">
+          <span class="num">03</span>
+          <span class="icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg>
+          </span>
+          <h3>Câmbio automático</h3>
+          <p>Manutenção preventiva e troca de fluido com máquina.</p>
+        </article>
+
+        <article class="service reveal" data-d="1">
+          <span class="num">04</span>
+          <span class="icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg>
+          </span>
+          <h3>Ar-condicionado automotivo</h3>
+          <p>Manutenção técnica.</p>
+        </article>
+
+        <article class="service reveal" data-d="2">
+          <span class="num">05</span>
+          <span class="icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 17h4V5H2v12h3M10 17a2 2 0 1 1-4 0M20 17h2v-3.3L19.5 9H14v8h2M20 17a2 2 0 1 1-4 0"/></svg>
+          </span>
+          <h3>Frotas e diesel</h3>
+          <p>Atendimento para utilitários e veículos a diesel.</p>
+        </article>
+      </div>
+
+      <div class="service-cta reveal">
+        <p>Não sabe o que seu carro tem?<span>Descreva o problema e a gente avalia com critério.</span></p>
+        <button class="btn btn-primary" data-open-booking type="button">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.4 15.16L2 22l4.98-1.6A9.9 9.9 0 1 0 12.04 2Zm5.78 14.06c-.24.68-1.4 1.3-1.94 1.35-.52.06-1.17.08-1.88-.12a16.7 16.7 0 0 1-1.7-.63c-3-1.3-4.95-4.33-5.1-4.53-.15-.2-1.22-1.62-1.22-3.1 0-1.46.78-2.19 1.05-2.49.28-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.24.6.83 2.04.9 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.14.17-.3.39-.43.52-.15.15-.3.31-.13.6.17.3.75 1.25 1.62 2.03 1.11 1 2.05 1.3 2.34 1.45.3.15.47.13.64-.08.17-.2.73-.86.93-1.15.2-.3.4-.25.67-.15.27.1 1.7.8 1.99.95.3.15.5.22.57.35.07.12.07.73-.17 1.4Z"/></svg>
+          Agendar avaliação
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="estrutura" aria-labelledby="estrutura-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="kicker">Nosso espaço</div>
+        <h2 id="estrutura-title">Estrutura para <span class="h2-accent">cuidar bem</span></h2>
+        <p>Estrutura moderna e organizada para oferecer o melhor atendimento ao seu veículo.</p>
+      </div>
+
+      <div class="gallery reveal" aria-label="Fotos da estrutura da oficina">
+        <button class="g-item" type="button" data-full="assets/foto-oficina.webp" aria-label="Ampliar foto da estrutura">
+          <img src="assets/foto-oficina.webp" alt="Estrutura da Soluções Automotivas Tochiba" width="720" height="1280" loading="lazy">
+          <span class="g-zoom" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg></span>
+        </button>
+        <button class="g-item" type="button" data-full="assets/foto-estrutura.webp" aria-label="Ampliar foto da estrutura">
+          <img src="assets/foto-estrutura.webp" alt="Ambiente da Soluções Automotivas Tochiba" width="720" height="1280" loading="lazy">
+          <span class="g-zoom" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg></span>
+        </button>
+        <button class="g-item" type="button" data-full="assets/foto-ambiente.webp" aria-label="Ampliar foto da estrutura">
+          <img src="assets/foto-ambiente.webp" alt="Espaço interno da Soluções Automotivas Tochiba" width="720" height="1280" loading="lazy">
+          <span class="g-zoom" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg></span>
+        </button>
+      </div>
+
+      <div class="space-features">
+        <div class="space-item reveal">
+          <div class="icon-sm"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.2 2.2-3-3 2.2-2.2Z"/></svg></div>
+          <h4>Oficina completa</h4>
+          <p>Ferramentas modernas para diagnóstico e manutenção.</p>
+        </div>
+        <div class="space-item reveal" data-d="1">
+          <div class="icon-sm"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V6M6 12l6-6 6 6M6 20h12"/></svg></div>
+          <h4>Elevadores profissionais</h4>
+          <p>Reparos seguros e eficientes.</p>
+        </div>
+        <div class="space-item reveal" data-d="2">
+          <div class="icon-sm"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11V8a3 3 0 0 1 6 0v3M13 11V8a3 3 0 0 1 6 0v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h10"/></svg></div>
+          <h4>Sala de espera</h4>
+          <p>Ambiente confortável durante o serviço.</p>
+        </div>
+        <div class="space-item reveal" data-d="3">
+          <div class="icon-sm"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 8-9-5-9 5 9 5 9-5Z"/><path d="M3 8v8l9 5 9-5V8M12 13v8"/></svg></div>
+          <h4>Peças e acessórios</h4>
+          <p>Amplo estoque de peças originais e de qualidade.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section why" id="diferenciais" aria-labelledby="diferenciais-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="kicker">Por que escolher</div>
+        <h2 id="diferenciais-title">Confiança que vem <span class="h2-accent">do tempo</span></h2>
+      </div>
+      <div class="why-grid">
+        <aside class="why-card reveal">
+          <div class="big">20<sup>+</sup></div>
+          <h3>anos cuidando de veículos em Gravatal</h3>
+          <p>Experiência de oficina, olhar técnico e atendimento de quem conhece a região e quem está de passagem.</p>
+          <div class="line"></div>
+        </aside>
+        <div class="why-list reveal" data-d="1">
+          <div class="why-item">
+            <span class="check"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg></span>
+            <p>Mais de 20 anos de experiência.</p>
+            <span class="idx">01</span>
+          </div>
+          <div class="why-item">
+            <span class="check"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg></span>
+            <p>Avaliação criteriosa antes do serviço.</p>
+            <span class="idx">02</span>
+          </div>
+          <div class="why-item">
+            <span class="check"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg></span>
+            <p>Agilidade em problemas de injeção eletrônica, inclusive para quem está de passagem.</p>
+            <span class="idx">03</span>
+          </div>
+          <div class="why-item">
+            <span class="check"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg></span>
+            <p>Serviço garantido, com transparência e responsabilidade.</p>
+            <span class="idx">04</span>
+          </div>
+          <div class="why-item">
+            <span class="check"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg></span>
+            <p>Várias opções de pagamento.</p>
+            <span class="idx">05</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="depoimentos" aria-labelledby="depoimentos-title">
+    <div class="wrap">
+      <div class="reviews-head reveal">
+        <div class="section-head" style="margin-bottom:0">
+          <div class="kicker">O que nossos clientes dizem</div>
+          <h2 id="depoimentos-title">Reputação <span class="h2-accent">na prática</span></h2>
+        </div>
+        <div class="rating-box">
+          <span class="score">4,5<span>/5</span></span>
+          <span>
+            <span class="stars" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5 1-4.7 4.6 1.1 6.4-5.8-3-5.8 3 1.1-6.4L2.6 9.5l6.5-1z"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5 1-4.7 4.6 1.1 6.4-5.8-3-5.8 3 1.1-6.4L2.6 9.5l6.5-1z"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5 1-4.7 4.6 1.1 6.4-5.8-3-5.8 3 1.1-6.4L2.6 9.5l6.5-1z"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5 1-4.7 4.6 1.1 6.4-5.8-3-5.8 3 1.1-6.4L2.6 9.5l6.5-1z"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="opacity:.35"><path d="M12 2.6l2.9 5.9 6.5 1-4.7 4.6 1.1 6.4-5.8-3-5.8 3 1.1-6.4L2.6 9.5l6.5-1z"/></svg>
+            </span>
+            <small>4,5/5 no Facebook (8 votos)</small>
+          </span>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review reveal">
+          <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+          <blockquote>O atendimento foi nota 10 e forma de pagamento deram várias opções</blockquote>
+          <div class="who">
+            <span class="av" aria-hidden="true">JA</span>
+            <span><strong>Jorge Amorin</strong><small>Avaliação no Google</small></span>
+          </div>
+        </article>
+        <article class="review reveal" data-d="1">
+          <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+          <blockquote>Eles oferecem uma ótima receptividade, experiência no trabalho e confiabilidade.</blockquote>
+          <div class="who">
+            <span class="av" aria-hidden="true">AS</span>
+            <span><strong>Albertina Soth</strong><small>Avaliação no Google</small></span>
+          </div>
+        </article>
+        <article class="review reveal" data-d="2">
+          <div class="quote-mark" aria-hidden="true">&ldquo;</div>
+          <blockquote>Funcionários prestativos, ambiente bem organizado.</blockquote>
+          <div class="who">
+            <span class="av" aria-hidden="true">TZ</span>
+            <span><strong>Toli - Naxhiandro Zanluchi</strong><small>Avaliação no Google</small></span>
+          </div>
+        </article>
+      </div>
+      <div class="reviews-note reveal">
+        <span>Depoimentos publicados no Google.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" id="contato" aria-labelledby="contato-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="kicker">Venha nos visitar</div>
+        <h2 id="contato-title">Agende ou passe <span class="h2-accent">para conversar</span></h2>
+        <p>Agende seu serviço ou tire suas dúvidas diretamente com nossa equipe.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="reveal">
+          <div class="info-card">
+            <span class="icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <div>
+              <h4>Endereço</h4>
+              <p>Rod. SC-370, s/n, esquina com R. Antônio Domingos da Silva<br>Termas do Gravatal, Gravatal - SC, 88735-000</p>
+              <a class="sub" href="https://www.google.com/maps/place/solu%C3%A7%C3%B5es+Automotivas+Tochiba/@-28.3235262,-49.0813542,17z" target="_blank" rel="noopener">Como chegar →</a>
+            </div>
+          </div>
+
+          <div class="info-card" style="margin-top:12px">
+            <span class="icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <div>
+              <h4>Horário de funcionamento</h4>
+              <p>Segunda a sexta · 08h00 às 12h00 e 13h30 às 18h00</p>
+              <p class="sub">Sábado e domingo fechado.</p>
+            </div>
+          </div>
+
+          <div class="info-card" style="margin-top:12px">
+            <span class="icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+            <div>
+              <h4>Contatos</h4>
+              <a href="https://wa.me/5548996115439?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Tochiba%20e%20gostaria%20de%20falar." target="_blank" rel="noopener">WhatsApp: (48) 99611-5439</a>
+              <a class="sub" href="tel:+554836482782">Telefone fixo: (48) 3648-2782</a>
+              <div class="socials">
+                <a class="social-link" href="https://www.instagram.com/solucoes_automotivas_tochiba" target="_blank" rel="noopener">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg>
+                  Instagram
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="book-panel reveal" data-d="1">
+          <span class="when"><span class="dot" style="width:7px;height:7px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 4px var(--orange-glow-soft)"></span> Agendamento rápido</span>
+          <h3>Reserve seu horário</h3>
+          <p>Preencha os dados do veículo e do serviço. A mensagem chega pronta no nosso WhatsApp.</p>
+          <button class="btn btn-primary btn-block btn-lg" data-open-booking type="button">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.4 15.16L2 22l4.98-1.6A9.9 9.9 0 1 0 12.04 2Zm5.78 14.06c-.24.68-1.4 1.3-1.94 1.35-.52.06-1.17.08-1.88-.12a16.7 16.7 0 0 1-1.7-.63c-3-1.3-4.95-4.33-5.1-4.53-.15-.2-1.22-1.62-1.22-3.1 0-1.46.78-2.19 1.05-2.49.28-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.24.6.83 2.04.9 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.14.17-.3.39-.43.52-.15.15-.3.31-.13.6.17.3.75 1.25 1.62 2.03 1.11 1 2.05 1.3 2.34 1.45.3.15.47.13.64-.08.17-.2.73-.86.93-1.15.2-.3.4-.25.67-.15.27.1 1.7.8 1.99.95.3.15.5.22.57.35.07.12.07.73-.17 1.4Z"/></svg>
+            Agendar pelo WhatsApp
+          </button>
+          <div class="note">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+            <span>Atendimento de segunda a sexta, dentro do horário de funcionamento. Sábado e domingo fechado.</span>
+          </div>
+          <div class="ghost-links">
+            <a href="tel:+554836482782">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              (48) 3648-2782
+            </a>
+            <a href="https://www.google.com/maps/place/solu%C3%A7%C3%B5es+Automotivas+Tochiba/@-28.3235262,-49.0813542,17z" target="_blank" rel="noopener">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              Ver no mapa
+            </a>
+          </div>
+        </aside>
+      </div>
+
+      <div class="map-wrap reveal">
+        <iframe title="Localização da Soluções Automotivas Tochiba no Google Maps" src="https://maps.google.com/maps?q=-28.3235262,-49.0813542&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <a class="btn btn-primary map-btn" href="https://www.google.com/maps/place/solu%C3%A7%C3%B5es+Automotivas+Tochiba/@-28.3235262,-49.0813542,17z" target="_blank" rel="noopener">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Como chegar
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#inicio" aria-label="Soluções Automotivas Tochiba">
+          <span class="brand-mark" aria-hidden="true"><img src="assets/logo-tochiba.png" alt="" width="320" height="249"></span>
+          <span class="brand-text"><small>Soluções Automotivas</small><strong>Tochiba</strong></span>
+        </a>
+        <p>Mecânica e elétrica automotiva em Gravatal - SC. Mais de 20 anos de experiência e atendimento de confiança.</p>
+        <div class="foot-social">
+          <a href="https://www.instagram.com/solucoes_automotivas_tochiba" target="_blank" rel="noopener" aria-label="Instagram da Tochiba">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="https://wa.me/5548996115439" target="_blank" rel="noopener" aria-label="WhatsApp da Tochiba">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.4 15.16L2 22l4.98-1.6A9.9 9.9 0 1 0 12.04 2Zm5.78 14.06c-.24.68-1.4 1.3-1.94 1.35-.52.06-1.17.08-1.88-.12a16.7 16.7 0 0 1-1.7-.63c-3-1.3-4.95-4.33-5.1-4.53-.15-.2-1.22-1.62-1.22-3.1 0-1.46.78-2.19 1.05-2.49.28-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.24.6.83 2.04.9 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.14.17-.3.39-.43.52-.15.15-.3.31-.13.6.17.3.75 1.25 1.62 2.03 1.11 1 2.05 1.3 2.34 1.45.3.15.47.13.64-.08.17-.2.73-.86.93-1.15.2-.3.4-.25.67-.15.27.1 1.7.8 1.99.95.3.15.5.22.57.35.07.12.07.73-.17 1.4Z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="foot-col">
+        <h4>Endereço</h4>
+        <p>Rod. SC-370, s/n<br>esquina com R. Antônio Domingos da Silva<br>Termas do Gravatal<br>Gravatal - SC · 88735-000</p>
+        <a href="https://www.google.com/maps/place/solu%C3%A7%C3%B5es+Automotivas+Tochiba/@-28.3235262,-49.0813542,17z" target="_blank" rel="noopener">Como chegar →</a>
+      </div>
+
+      <div class="foot-col">
+        <h4>Contatos</h4>
+        <a href="https://wa.me/5548996115439">WhatsApp (48) 99611-5439</a>
+        <a href="tel:+554836482782">Fixo (48) 3648-2782</a>
+        <a href="https://www.instagram.com/solucoes_automotivas_tochiba" target="_blank" rel="noopener">@solucoes_automotivas_tochiba</a>
+      </div>
+
+      <div class="foot-col">
+        <h4>Horário</h4>
+        <p>Segunda a sexta<br>08h00 às 12h00<br>13h30 às 18h00</p>
+        <p>Sábado e domingo: fechado</p>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> <strong>Soluções Automotivas Tochiba</strong> · Gravatal - SC</span>
+      <span>Mecânica e elétrica automotiva · Mais de 20 anos</span>
+    </div>
+  </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/5548996115439" data-open-booking aria-label="Agendar pelo WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.4 15.16L2 22l4.98-1.6A9.9 9.9 0 1 0 12.04 2Zm5.78 14.06c-.24.68-1.4 1.3-1.94 1.35-.52.06-1.17.08-1.88-.12a16.7 16.7 0 0 1-1.7-.63c-3-1.3-4.95-4.33-5.1-4.53-.15-.2-1.22-1.62-1.22-3.1 0-1.46.78-2.19 1.05-2.49.28-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.24.6.83 2.04.9 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.14.17-.3.39-.43.52-.15.15-.3.31-.13.6.17.3.75 1.25 1.62 2.03 1.11 1 2.05 1.3 2.34 1.45.3.15.47.13.64-.08.17-.2.73-.86.93-1.15.2-.3.4-.25.67-.15.27.1 1.7.8 1.99.95.3.15.5.22.57.35.07.12.07.73-.17 1.4Z"/></svg>
+  <span class="label">Agendar</span>
+</a>
+
+<div class="modal" id="bookingModal" aria-hidden="true">
+  <div class="modal-backdrop" data-close-modal></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="bookingTitle" aria-describedby="bookingDesc">
+    <div class="sheet-head">
+      <div>
+        <div class="kicker">Agendamento</div>
+        <h3 id="bookingTitle">Agendar pelo WhatsApp</h3>
+        <p id="bookingDesc">Preencha os dados e envie a mensagem pronta para a nossa equipe.</p>
+      </div>
+      <button class="close-btn" type="button" data-close-modal aria-label="Fechar formulário">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <form id="bookingForm" novalidate>
+      <div class="form-grid">
+        <div class="field" data-field="name">
+          <label for="bName">Nome <span class="req">*</span></label>
+          <input id="bName" name="name" type="text" autocomplete="name" placeholder="Seu nome" required>
+          <span class="err"></span>
+        </div>
+
+        <div class="field half" data-field="model">
+          <label for="bModel">Modelo do veículo <span class="req">*</span></label>
+          <input id="bModel" name="model" type="text" placeholder="Ex.: Fiat Siena" required>
+          <span class="err"></span>
+        </div>
+
+        <div class="field half" data-field="year">
+          <label for="bYear">Ano <span class="req">*</span></label>
+          <input id="bYear" name="year" type="number" inputmode="numeric" min="1950" max="2027" placeholder="Ex.: 2012" required>
+          <span class="err"></span>
+        </div>
+
+        <div class="field" data-field="service">
+          <label for="bService">Serviço ou problema <span class="req">*</span></label>
+          <input id="bService" name="service" type="text" list="serviceList" placeholder="Ex.: revisão, falha na injeção, ar-condicionado" required>
+          <datalist id="serviceList">
+            <option value="Revisão preventiva"></option>
+            <option value="Troca de óleo e filtros"></option>
+            <option value="Freios e suspensão"></option>
+            <option value="Elétrica / diagnóstico eletrônico"></option>
+            <option value="Câmbio automático"></option>
+            <option value="Ar-condicionado"></option>
+            <option value="Frota / veículo a diesel"></option>
+          </datalist>
+          <span class="err"></span>
+        </div>
+
+        <div class="field half" data-field="date">
+          <label for="bDate">Melhor dia <span class="req">*</span></label>
+          <input id="bDate" name="date" type="date" required>
+          <span class="hint">Somente segunda a sexta.</span>
+          <span class="err"></span>
+        </div>
+
+        <div class="field half" data-field="time">
+          <label for="bTime">Melhor horário <span class="req">*</span></label>
+          <select id="bTime" name="time" required>
+            <option value="">Selecione</option>
+          </select>
+          <span class="hint">08h–12h · 13h30–18h</span>
+          <span class="err"></span>
+        </div>
+      </div>
+
+      <div class="form-alert" id="formAlert" role="alert">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 2.4 18a2 2 0 0 0 1.7 3h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>
+        <span id="formAlertText"></span>
+      </div>
+
+      <div class="submit-row">
+        <button class="btn btn-primary btn-lg" type="submit">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.4 15.16L2 22l4.98-1.6A9.9 9.9 0 1 0 12.04 2Zm5.78 14.06c-.24.68-1.4 1.3-1.94 1.35-.52.06-1.17.08-1.88-.12a16.7 16.7 0 0 1-1.7-.63c-3-1.3-4.95-4.33-5.1-4.53-.15-.2-1.22-1.62-1.22-3.1 0-1.46.78-2.19 1.05-2.49.28-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.24.6.83 2.04.9 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.14.17-.3.39-.43.52-.15.15-.3.31-.13.6.17.3.75 1.25 1.62 2.03 1.11 1 2.05 1.3 2.34 1.45.3.15.47.13.64-.08.17-.2.73-.86.93-1.15.2-.3.4-.25.67-.15.27.1 1.7.8 1.99.95.3.15.5.22.57.35.07.12.07.73-.17 1.4Z"/></svg>
+          Enviar pelo WhatsApp
+        </button>
+        <span class="submit-note">Você será direcionado ao WhatsApp com a mensagem já escrita.</span>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <button class="lb-close" type="button" id="lbClose" aria-label="Fechar foto">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+  </button>
+  <button class="lb-prev" type="button" id="lbPrev" aria-label="Foto anterior">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+  </button>
+  <img id="lbImg" src="" alt="Foto ampliada da estrutura da oficina">
+  <button class="lb-next" type="button" id="lbNext" aria-label="Próxima foto">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+  </button>
+</div>
+
+<style>
+  section[id]{scroll-margin-top:calc(var(--head-h) + 14px)}
+
+  /* correção do tamanho da logo */
+  .site-head .brand-mark,.foot-brand .brand-mark{display:block;width:auto;max-width:none;height:auto}
+  .site-head .brand-mark img{height:60px;width:auto;max-width:none}
+  .foot-brand .brand-mark img{height:110px;width:auto;max-width:100%}
+  .head-inner .head-actions{margin-left:auto !important}
+</style>
+<script>
+(function () {
+  "use strict";
+
+  var WHATS_NUMBER = "5548996115439";
+  var EMPTY_MSG = "Olá! Vim pelo site da Tochiba e gostaria de falar.";
+
+  /* ---------- helpers de data/hora (São Paulo) ---------- */
+  function spDate() {
+    return new Intl.DateTimeFormat("en-CA", {
+      timeZone: "America/Sao_Paulo", year: "numeric", month: "2-digit", day: "2-digit"
+    }).format(new Date());
+  }
+  function spParts() {
+    var parts = new Intl.DateTimeFormat("en-US", {
+      timeZone: "America/Sao_Paulo", weekday: "short",
+      hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+    }).formatToParts(new Date());
+    var o = {};
+    parts.forEach(function (p) { if (p.type !== "literal") o[p.type] = p.value; });
+    return { weekday: o.weekday, hour: parseInt(o.hour, 10), minute: parseInt(o.minute, 10) };
+  }
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+  function minutesLabel(mins) { return pad(Math.floor(mins / 60)) + ":" + pad(mins % 60); }
+  function dateLabel(value) {
+    var d = new Date(value + "T12:00:00");
+    var txt = new Intl.DateTimeFormat("pt-BR", {
+      weekday: "long", day: "2-digit", month: "2-digit", year: "numeric"
+    }).format(d);
+    return txt.charAt(0).toUpperCase() + txt.slice(1);
+  }
+  function isWeekend(value) {
+    var d = new Date(value + "T12:00:00");
+    var wd = d.getDay();
+    return wd === 0 || wd === 6;
+  }
+
+  var nowYear = parseInt(spDate().slice(0, 4), 10);
+  document.getElementById("year").textContent = nowYear;
+
+  /* ---------- header ---------- */
+  var header = document.querySelector(".site-head");
+  function onScroll() {
+    if (window.scrollY > 8) header.classList.add("scrolled");
+    else header.classList.remove("scrolled");
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- menu mobile ---------- */
+  var menuBtn = document.getElementById("menuBtn");
+  var mobileMenu = document.getElementById("mobileMenu");
+  function closeMenu() {
+    mobileMenu.classList.remove("open");
+    menuBtn.setAttribute("aria-expanded", "false");
+    menuBtn.setAttribute("aria-label", "Abrir menu");
+  }
+  menuBtn.addEventListener("click", function () {
+    var open = mobileMenu.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    menuBtn.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
+  });
+  mobileMenu.querySelectorAll("a").forEach(function (a) {
+    a.addEventListener("click", closeMenu);
+  });
+  window.addEventListener("resize", function () {
+    if (window.innerWidth >= 960) closeMenu();
+  });
+
+  /* ---------- nav ativa ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll(".site-nav a"));
+  var sectionIds = ["servicos", "estrutura", "diferenciais", "depoimentos", "contato"];
+  if ("IntersectionObserver" in window) {
+    var navObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          navLinks.forEach(function (a) {
+            a.classList.toggle("active", a.getAttribute("href") === "#" + entry.target.id);
+          });
+        }
+      });
+    }, { rootMargin: "-45% 0px -50% 0px", threshold: 0 });
+    sectionIds.forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) navObserver.observe(el);
+    });
+  }
+
+  /* ---------- status aberto/fechado ---------- */
+  var statusEl = document.getElementById("openStatus");
+  function updateStatus() {
+    var p = spParts();
+    var mins = p.hour * 60 + p.minute;
+    var weekday = ["Mon", "Tue", "Wed", "Thu", "Fri"].indexOf(p.weekday) !== -1;
+    var open = weekday && ((mins >= 480 && mins < 720) || (mins >= 810 && mins < 1080));
+    var label = statusEl.querySelector("span");
+    statusEl.classList.remove("open", "closed");
+    if (open) {
+      statusEl.classList.add("open");
+      label.textContent = "Aberto agora";
+    } else {
+      statusEl.classList.add("closed");
+      label.textContent = "Fechado agora";
+    }
+    statusEl.title = "Segunda a sexta, 08h–12h e 13h30–18h";
+  }
+  updateStatus();
+  setInterval(updateStatus, 60000);
+
+  /* ---------- reveal ---------- */
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll(".reveal"));
+  if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    var revealObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in");
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+    revealEls.forEach(function (el) { revealObserver.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add("in"); });
+  }
+
+  /* ---------- modal de agendamento ---------- */
+  var modal = document.getElementById("bookingModal");
+  var sheet = modal.querySelector(".sheet");
+  var form = document.getElementById("bookingForm");
+  var nameInput = document.getElementById("bName");
+  var modelInput = document.getElementById("bModel");
+  var yearInput = document.getElementById("bYear");
+  var serviceInput = document.getElementById("bService");
+  var dateInput = document.getElementById("bDate");
+  var timeInput = document.getElementById("bTime");
+  var alertBox = document.getElementById("formAlert");
+  var alertText = document.getElementById("formAlertText");
+  var lastFocus = null;
+
+  yearInput.max = String(nowYear + 1);
+  dateInput.min = spDate();
+
+  var slots = [];
+  for (var m = 480; m < 720; m += 30) slots.push(m);
+  for (var m2 = 810; m2 < 1080; m2 += 30) slots.push(m2);
+
+  function buildSlots(selectedDate) {
+    var current = timeInput.value;
+    timeInput.innerHTML = '<option value="">Selecione</option>';
+    var p = spParts();
+    var nowMins = p.hour * 60 + p.minute;
+    var isToday = selectedDate === spDate();
+    slots.forEach(function (mins) {
+      var opt = document.createElement("option");
+      opt.value = minutesLabel(mins);
+      opt.textContent = minutesLabel(mins);
+      if (isToday && mins <= nowMins + 30) {
+        opt.disabled = true;
+        opt.textContent += " — indisponível";
+      }
+      timeInput.appendChild(opt);
+    });
+    if (current && slots.indexOf(parseInt(current.split(":")[0], 10) * 60 + parseInt(current.split(":")[1], 10)) !== -1) {
+      timeInput.value = current;
+    }
+  }
+  buildSlots("");
+  dateInput.addEventListener("change", function () {
+    buildSlots(dateInput.value);
+    clearField(dateInput);
+    if (dateInput.value && isWeekend(dateInput.value)) {
+      setFieldError(dateInput, "Atendemos somente de segunda a sexta.");
+    }
+  });
+  timeInput.addEventListener("change", function () { clearField(timeInput); });
+
+  function setFieldError(input, message) {
+    var field = input.closest(".field");
+    field.classList.add("invalid");
+    input.setAttribute("aria-invalid", "true");
+    field.querySelector(".err").textContent = message;
+  }
+  function clearField(input) {
+    var field = input.closest(".field");
+    field.classList.remove("invalid");
+    input.removeAttribute("aria-invalid");
+    field.querySelector(".err").textContent = "";
+  }
+  function clearAll() {
+    [nameInput, modelInput, yearInput, serviceInput, dateInput, timeInput].forEach(clearField);
+    alertBox.classList.remove("show");
+    alertText.textContent = "";
+  }
+
+  function openBooking(e) {
+    if (e) e.preventDefault();
+    if (mobileMenu.classList.contains("open")) closeMenu();
+    lastFocus = document.activeElement;
+    modal.classList.add("open");
+    modal.setAttribute("aria-hidden", "false");
+    document.body.classList.add("locked");
+    sheet.scrollTop = 0;
+    window.setTimeout(function () { nameInput.focus(); }, 220);
+  }
+  function closeBooking() {
+    modal.classList.remove("open");
+    modal.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("locked");
+    if (lastFocus && typeof lastFocus.focus === "function") lastFocus.focus();
+  }
+  document.querySelectorAll("[data-open-booking]").forEach(function (btn) {
+    btn.addEventListener("click", openBooking);
+  });
+  modal.querySelectorAll("[data-close-modal]").forEach(function (el) {
+    el.addEventListener("click", closeBooking);
+  });
+  document.addEventListener("keydown", function (e) {
+    if (!modal.classList.contains("open")) return;
+    if (e.key === "Escape") { closeBooking(); return; }
+    if (e.key === "Tab") {
+      var focusables = sheet.querySelectorAll('button, input, select, textarea, a[href]');
+      var list = Array.prototype.filter.call(focusables, function (el) {
+        return !el.disabled && el.offsetParent !== null;
+      });
+      if (!list.length) return;
+      var first = list[0];
+      var last = list[list.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+
+  /* ---------- validação e envio ---------- */
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    clearAll();
+    var errors = 0;
+    var firstInvalid = null;
+
+    function fail(input, message) {
+      errors++;
+      setFieldError(input, message);
+      if (!firstInvalid) firstInvalid = input;
+    }
+
+    var name = nameInput.value.trim();
+    var model = modelInput.value.trim();
+    var year = parseInt(yearInput.value, 10);
+    var service = serviceInput.value.trim();
+    var date = dateInput.value;
+    var time = timeInput.value;
+
+    if (name.length < 2) fail(nameInput, "Informe seu nome.");
+    if (model.length < 2) fail(modelInput, "Informe o modelo do veículo.");
+    if (!yearInput.value || isNaN(year) || year < 1950 || year > nowYear + 1) {
+      fail(yearInput, "Informe um ano entre 1950 e " + (nowYear + 1) + ".");
+    }
+    if (service.length < 3) fail(serviceInput, "Descreva o serviço ou o problema.");
+    if (!date) {
+      fail(dateInput, "Escolha o melhor dia.");
+    } else {
+      var today = spDate();
+      if (date < today) fail(dateInput, "Escolha uma data a partir de hoje.");
+      else if (isWeekend(date)) fail(dateInput, "Atendemos somente de segunda a sexta.");
+    }
+    if (!time) {
+      fail(timeInput, "Escolha o melhor horário.");
+    } else if (date && date === spDate()) {
+      var pnow = spParts();
+      var nowMins = pnow.hour * 60 + pnow.minute;
+      var selMins = parseInt(time.split(":")[0], 10) * 60 + parseInt(time.split(":")[1], 10);
+      if (selMins <= nowMins + 30) {
+        fail(timeInput, "Escolha um horário com pelo menos 30 min de antecedência.");
+      }
+    }
+
+    if (errors > 0) {
+      alertText.textContent = "Confira os campos destacados para continuar.";
+      alertBox.classList.add("show");
+      if (firstInvalid) {
+        firstInvalid.focus();
+      }
+      return;
+    }
+
+    var message =
+      "Olá! Gostaria de agendar um serviço na Soluções Automotivas Tochiba.\n\n" +
+      "Nome: " + name + "\n" +
+      "Veículo: " + model + " " + year + "\n" +
+      "Serviço/problema: " + service + "\n" +
+      "Melhor dia: " + dateLabel(date) + "\n" +
+      "Melhor horário: " + time + "\n\n" +
+      "Mensagem enviada pelo site.";
+    var url = "https://wa.me/" + WHATS_NUMBER + "?text=" + encodeURIComponent(message);
+    var win = window.open(url, "_blank");
+    if (win) win.opener = null;
+    else window.location.href = url;
+    closeBooking();
+  });
+
+  /* ---------- lightbox ---------- */
+  var gallery = Array.prototype.slice.call(document.querySelectorAll(".g-item"));
+  var lightbox = document.getElementById("lightbox");
+  var lbImg = document.getElementById("lbImg");
+  var lbClose = document.getElementById("lbClose");
+  var lbPrev = document.getElementById("lbPrev");
+  var lbNext = document.getElementById("lbNext");
+  var lbIndex = 0;
+  var lbFocus = null;
+
+  function showImage(i) {
+    lbIndex = (i + gallery.length) % gallery.length;
+    lbImg.src = gallery[lbIndex].getAttribute("data-full");
+  }
+  function openLightbox(i) {
+    lbFocus = document.activeElement;
+    showImage(i);
+    lightbox.classList.add("open");
+    lightbox.setAttribute("aria-hidden", "false");
+    document.body.classList.add("locked");
+    lbClose.focus();
+  }
+  function closeLightbox() {
+    lightbox.classList.remove("open");
+    lightbox.setAttribute("aria-hidden", "true");
+    if (!modal.classList.contains("open")) document.body.classList.remove("locked");
+    if (lbFocus && typeof lbFocus.focus === "function") lbFocus.focus();
+  }
+  gallery.forEach(function (item, i) {
+    item.addEventListener("click", function () { openLightbox(i); });
+  });
+  lbClose.addEventListener("click", closeLightbox);
+  lbPrev.addEventListener("click", function () { showImage(lbIndex - 1); });
+  lbNext.addEventListener("click", function () { showImage(lbIndex + 1); });
+  lbImg.addEventListener("click", closeLightbox);
+  lightbox.addEventListener("click", function (e) {
+    if (e.target === lightbox) closeLightbox();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (!lightbox.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") showImage(lbIndex - 1);
+    if (e.key === "ArrowRight") showImage(lbIndex + 1);
+  });
+})();
+</script>
+</body>
+</html>
